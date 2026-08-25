@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "configVersion": 1,
+  "hideSelectors": [
+    ".aia-bubble",
+    ".aia-bobo"
+  ],
+  "disableAnimationSelectors": [
+    ".aia-bobo"
+  ],
+  "features": {
+    "aiBubble": {
+      "enabled": true
+    }
+  }
+}
